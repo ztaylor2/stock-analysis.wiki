@@ -1,10 +1,3 @@
-Git Workflow:
-
-- Use GitHub issues for todos
-- Production branch for testing (develop branch in image below represents this)
-- Master for production deployment
-- Not pictured: backup production branch.  
-
 Git Workflow
 =============
 
